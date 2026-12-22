@@ -1,0 +1,4 @@
+accessWidener v1 named
+accessible method net/minecraft/client/render/VertexConsumerProvider$Immediate <init> (Lnet/minecraft/client/render/BufferBuilder;Ljava/util/Map;)V
+extendable method net/minecraft/client/render/VertexConsumerProvider$Immediate <init> (Lnet/minecraft/client/render/BufferBuilder;Ljava/util/Map;)V
+accessible field net/minecraft/client/render/RenderLayer translucent Z

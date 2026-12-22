@@ -1,0 +1,10 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "net.raphimc.immediatelyfast.injection.mixins",
+  "compatibilityLevel": "JAVA_8",
+  "plugin": "net.raphimc.immediatelyfast.injection.ImmediatelyFastMixinPlugin",
+  "client": ["MixinDebugHud", "MixinGL11", "MixinGlyphAtlasTexture", "MixinVertexConsumerProvider"],
+  "injectors": { "defaultRequire": 1 },
+  "overwrites": { "requireAnnotations": true }
+}
